@@ -1,0 +1,21 @@
+{
+  "name": "ai-call-assistant",
+  "version": "1.0.0",
+  "description": "AI call assistant for Lokesh using Twilio, Gemini, Email, and WhatsApp notifications.",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node test/run-tests.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "nodemailer": "^8.0.7"
+  },
+  "devDependencies": {}
+}
